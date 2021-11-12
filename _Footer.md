@@ -1,0 +1,1 @@
+y@R and You-At-A-Resource are trademarks of Count Anthony Harrison, operating from Cumberland in the United Kingdom.
